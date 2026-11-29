@@ -1,38 +1,43 @@
-# Luiz Fernando Gonçalves
+# Oi, eu sou o Luiz 👋
 
-Desenvolvedor **full-stack**, com especialidade em back-end usando **TypeScript**, **NestJS**, **APIs** e **PostgreSQL**. Atuo de ponta a ponta, da modelagem de regras de negócio e persistência de dados à construção de interfaces e experiências de produto.
+Dev full-stack em Campo Grande/MS. Hoje passo a maior parte do tempo conectando **agentes de IA a sistemas reais**: servidores MCP, orquestração de agentes e automações que tiram trabalho repetitivo do caminho das pessoas.
 
-## Em foco
+Gosto de entender como a operação funciona, achar onde o processo trava e construir o que destrava, seja uma API, uma integração ou um agente.
 
-- APIs REST com NestJS, validação, autenticação e controle de acesso
-- Modelagem e persistência com PostgreSQL e Prisma
-- Qualidade e entrega com Jest, Swagger, Docker e CI
-- Aplicações completas com Next.js, Hotwire e Ruby on Rails, integrando front-end, API e banco de dados
+## No que estou mexendo agora
 
-<img src="https://skillicons.dev/icons?i=ts,nestjs,postgres,prisma,docker,rails&theme=light&perline=6" alt="TypeScript, NestJS, PostgreSQL, Prisma, Docker e Ruby on Rails" />
+- 🤖 **Model Context Protocol**: servidores que dão a modelos de IA acesso controlado a CRMs e outros sistemas, sem expor segredos
+- 🧩 **Orquestração de agentes**: separar quem planeja, quem implementa e quem revisa, e só integrar o que passa nos testes
+- ⚙️ **Automação com IA** no backoffice e no atendimento da Sanágua
+- 🛠️ Projetos sob medida com Node.js, NestJS, Next.js e PostgreSQL
 
-## Experiência recente
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,nextjs,postgres,prisma,docker,cloudflare,py&perline=9" alt="TypeScript, Node.js, NestJS, Next.js, PostgreSQL, Prisma, Docker, Cloudflare e Python" />
 
-O GESTUR foi o projeto vencedor do hackathon Pantanal Tech 2025. Participei de todas as etapas, do pitch e da concepção no Figma à prototipação, desenvolvimento e deploy.
+## Projetos em foco
 
-No projeto privado, atuo como desenvolvedor full-stack. No front-end, contribuo com Next.js, integração de contratos com a API, autenticação e arquitetura do App Router. No back-end, trabalho com NestJS, PostgreSQL e Prisma, módulos de reuniões e documentos, autenticação JWT, autorização por papéis, upload de arquivos, Swagger, Docker e testes automatizados.
+### [Elo](https://github.com/Luf3r/Elo)
 
-## Projeto em foco
+Servidor MCP que liga agentes de IA ao CRM Agendor. Os agentes leem as conversas de atendimento e atualizam o CRM sem receber segredos nem acesso irrestrito, com políticas versionadas e execução recuperável. É a versão aberta do que implanto na Sanágua.
 
-### [Quitando](https://github.com/Luf3r/Quitando)
+`TypeScript` · `Cloudflare Workers` · `MCP` · `OAuth 2.1`
 
-Aplicação em Rails + Hotwire para grupos encerrarem despesas compartilhadas. Calcula saldos por meio de um ledger auditável e usa um algoritmo guloso determinístico sobre grafos de dívida para reduzir as transferências necessárias na quitação.
+### [Contracanto](https://github.com/Luf3r/Contracanto)
 
-<a href="https://github.com/Luf3r/Quitando">
-  <img width="640" src="https://opengraph.githubassets.com/1/Luf3r/Quitando" alt="Cartão do repositório Quitando" />
-</a>
+Orquestrador de agentes de IA para código. Cada tarefa sai de um plano, é implementada num worktree isolado, passa por revisão e só é integrada com a suíte de testes verde. Meu [portfólio](https://luizfernandoportifolio.com.br/) foi construído inteiro com ele.
 
-## Projetos arquivados
+`Python` · `MCP` · `Git` · `Claude Code`
 
-### [Fluxo](https://github.com/Luf3r/Fluxo)
+### GESTUR
 
-Aplicação de finanças pessoais full-stack, atualmente arquivada, com NestJS, Fastify, Prisma, PostgreSQL, Redis e Next.js. Inclui autenticação, orçamentos, metas, análises e relatórios em PDF.
+Sistema de documentos e agenda para a Secretaria de Turismo de Aquidauana/MS. Liderei a equipe de 3 devs que venceu o **Hackathon Pantanal Tech 2025** e levamos o projeto da ideia ao deploy.
 
-### [Fluxo-On-Rails](https://github.com/Luf3r/Fluxo-On-Rails)
+`NestJS` · `PostgreSQL` · `Next.js` · `PWA`
 
-Versão em Ruby on Rails do Fluxo, também arquivada. Foi construída com Rails 8.1, Hotwire, Neon Postgres, Devise e os adaptadores Solid.
+## Outros projetos
+
+- [Quitando](https://github.com/Luf3r/Quitando): Rails + Hotwire para grupos acertarem despesas compartilhadas, com ledger auditável e um algoritmo guloso que reduz o número de transferências
+- [Fluxo](https://github.com/Luf3r/Fluxo) e [Fluxo-On-Rails](https://github.com/Luf3r/Fluxo-On-Rails): finanças pessoais em NestJS/Next.js e em Rails 8 (arquivados)
+
+## Onde me encontrar
+
+[Portfólio](https://luizfernandoportifolio.com.br/) · [LinkedIn](https://www.linkedin.com/in/luiz-developer/) · [Currículo](https://luizfernandoportifolio.com.br/cv/curriculo.pdf)
